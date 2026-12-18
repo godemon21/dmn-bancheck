@@ -80,7 +80,7 @@ HEADERS_BASE = {
     "Accept": "*/*",
     "Accept-Encoding": "identity",
     "X-GA": "v1 1",
-    "ReleaseVersion": "OB55",
+    "ReleaseVersion": "OB56",
     "Content-Type": "application/x-www-form-urlencoded",
     "X-Unity-Version": "2018.4.12f1",
 }
